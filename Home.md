@@ -1,6 +1,6 @@
-# MVC흐름으로 로그인과 회원가입 웹프로그램 만들기
+## MVC흐름으로 로그인과 회원가입 웹프로그램 만들기
 ---
-## 전체적인 MVC 흐름도
+### 전체적인 MVC 흐름도
 
 ######jsp에서 입력받은 data들을 서블릿에 가져와서 java beans인 MemberService를 통해 수행하고 return된 결과를 해당jsp로 forwarding시켜준다.
 ---
